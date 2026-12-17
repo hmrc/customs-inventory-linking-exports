@@ -3,7 +3,7 @@ import sbt._
 object AppDependencies {
 
   val playVersion = "play-30"
-  val bootstrap = "10.9.0"
+  val bootstrap = "10.10.0"
 
   val compile: Seq[ModuleID] = Seq(
     "org.typelevel"      %% "cats-core"                       % "2.13.0",
